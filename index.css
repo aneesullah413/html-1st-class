@@ -1,0 +1,29 @@
+.heading1 {
+    color: blue;
+    background-color: yellow;
+
+}
+.heading2 {
+    color: green;
+    background-color: lightgreen;
+}
+.heading3 {
+    color: red;
+    background-color: gray;
+}
+.heading4 {
+    color: purple;
+    background-color: pink
+    ;
+}
+.heading5 {
+    color: orange;
+    background-color: lightblue ;
+}
+.heading6 {
+    color: pink;
+    background-color: black  ;
+}
+.body {
+    background-color: rgb(235, 231, 231);
+}
